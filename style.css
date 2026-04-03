@@ -1,0 +1,99 @@
+/*ส่วนของหน้าปก (hero section)*/
+
+.hero {
+    display: flex; /*แบ่งซ้ายขวา*/
+    align-items: center; /*จัดให้อยู่ตรงกลาง*/
+    justify-content: space-between; /*ดันซ้ายขวาให้ห่างกัน*/
+    min-height: calc(100vh - 70px); /*ความสูงเต็มจอ ลบความสูงของเมนูด้านบนออก*/ 
+    /*calc เป็นเครื่องคิดเลขใน css*/
+    padding: 0 10%; /*เว้นระยะขอบซ้านขวา 10% ให้มีช่องว่าง*/
+    background-color: #f4f4f9;
+    /*background-image: url(dog.jpg);*/
+
+}
+
+.hero-content {
+    max-width: 50%; /*ขีดจำกัดความกว้างไม่ให้เกินครึ่งจอ*/
+}
+
+.hero-content h1 {
+    font-size: 3rem; /*1 rem = 16px*/
+    color: #222;
+    margin-bottom: 30px;
+}
+
+.highlight {
+    color: #ff0000;
+
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6; /*เพิมระยะห่างระหว่างบรรทัดให้อ่านง่ายขึ้น*/
+    
+}
+
+/*ตกแต่งปุ่มกดกันนน*/
+.btn {
+    display: inline-block; /*อยู่ในบรรทัดเดียวกัน กำหมดขนาดได้*/
+    background-color: #4caf50;
+    color: white;
+    padding: 12px 24px; /*กำหนดขนาดกล่องได้*/
+    text-decoration: none; /*ขีดเส้นใต้หาย*/
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s; /*อนิเมชั้น ตอนขยายจะสมูท*/
+}
+
+.btn:hover {
+    background-color: #45a049;
+    transform: scale(1.05); /*การขยาย ทำให้ปุ่มขยายดูสวยขึ้น*/
+}
+
+.hero-image {
+    max-width: 40%; /*จำกัดพื้นที่*/
+}
+.hero-image img {
+    width: 100%; /*ให้รูปขยายเต็มกล่อง 40% ที่เราเตรียมไว้*/
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgb(0,0,0,0.15) /*ใส่เงาให้ดูลอยๆ มีมิติ*/
+}
+
+/*
+-----------------------------------------------------------------------------------
+ส่วนของ About Me
+-----------------------------------------------------------------------------------
+*/
+
+.about-page {
+    padding: 80px 10%; /*เว้นระยะ บน-ล่าง 80px, ช้าย-ขวา 10%*/
+    background-color: #ffffff;
+    min-height: calc(100vh-70px);
+    display: flex;
+}
+
+.about-content {
+    max-width: 800px; /*จำกัดความกว้าง ไม่ให้ข้อความยาวทะลุจอ*/
+    /*margin: 0 auto; /*คำสั่งพิเศษ ดันกล่องนี้ให้อยู่กลางหน้าจอเสมอ*/
+}
+
+.about-content h1 {
+    font-size: 2.5rem;
+    color: #222;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #4caf50; /*ขีดเส้นใต้หัวข้อด้วยสีเขียว โดย 3px คือ ความหนา solid รุปแบบเส้น จะมี dashed dotted*/
+    display: inline-block;
+}
+
+.about-content h2 {
+    margin-top: 30px;
+    color: #4caf50;
+}
+
+.about-content ul {
+    margin-top: 15px;
+    margin-left: 20px;
+    line-height: 1.8; /*ระยะห่างระหว่างบรรทัด*/
+}
