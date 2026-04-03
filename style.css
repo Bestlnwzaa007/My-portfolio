@@ -48,7 +48,7 @@
 }
 
 .btn:hover {
-    background-color: #45a049;
+    background-color: #3c8b3f;
     transform: scale(1.05); /*การขยาย ทำให้ปุ่มขยายดูสวยขึ้น*/
 }
 
@@ -97,3 +97,36 @@
     margin-left: 20px;
     line-height: 1.8; /*ระยะห่างระหว่างบรรทัด*/
 }
+
+header {
+    background-color: #222222;
+    color: white;
+    padding: 20px 50px;
+    position: sticky; /*ใช้ตอนเลื่อรน scoll หน้าจอ เวเลาเราเลื่อนมันจะติดอยู่ด้านบน*/
+    top: 0;
+    display: flex;
+    justify-content: space-between; /*ใช้คู่กับ display: flex ใน header มันจะแยกสองอัน ซ้าย ขวา*/
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+nav {
+    display: flex; /*จัดให้ลิ้งอยู่ในแถวเดียวกัน*/
+}
+
+nav a {
+    color: white;
+    text-decoration: none; /*เอาเส้นออก*/
+    margin-left: 30px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff7b00;
+}
+
