@@ -48,6 +48,7 @@
 }
 
 .btn:hover {
+    cursor: pointer;
     background-color: #3c8b3f;
     transform: scale(1.05); /*การขยาย ทำให้ปุ่มขยายดูสวยขึ้น*/
 }
@@ -57,6 +58,7 @@
 }
 .hero-image img {
     width: 100%; /*ให้รูปขยายเต็มกล่อง 40% ที่เราเตรียมไว้*/
+
     border-radius: 20px;
     box-shadow: 0 10px 20px rgb(0,0,0,0.15) /*ใส่เงาให้ดูลอยๆ มีมิติ*/
 }
@@ -129,4 +131,86 @@ nav a {
 nav a:hover {
     color: #ff7b00;
 }
+
+/*
+-----------------------------------------------------------------------------------
+ปุ่มสลับ โหมดมืด 
+-----------------------------------------------------------------------------------
+*/
+.theme-switch {
+    margin-left: 30px; /*เว้นระยะห่างจากเมนุติดต่อ*/
+    display: inline-block;
+    position: relative; /*เป็นการกำหนดให้ ตัว lable เป็นกล่องอ้างอิง เพื่อให้ของที่อยุ่ด้านในเช่น ตัวเลื่อน วิ่งไปมาดดยที่ไม่หลุดออกนอกกรอบ 50*24 นี้*/
+    width: 50px;
+    height: 24px;
+
+}
+
+/*ซ่อนกล่องสี่เหลี่ยนติ๊กถูกแบบดั้งเดิมทิ้ง แต่ยังทำงานได้เพราะเราคลิก ผ่านlable แทน*/
+.theme-switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute; /*สั่งให้ลอยออกจาก ตำแหลน่องปกติแล้วไปยู่ในตำแหน่องของ กล่องแม่ที่ใหญ่สุด ก็คือ lable ใช่คู่กับพวก top left right bottom*/
+    cursor: pointer; /*เปลี่ยนจากรูปเมาส์เป็นรูปมือ เวลาชี้*/
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #ccc; /*สีตอนปิดสวิตซ์*/
+    transition: 0.4s;
+    border-radius: 34px;
+}
+
+/*สร้างปุ่มกลมๆ สีขาว*/
+.slider:before /*before คือคำสั่งให้สร้าง ก้อนอะไรสักอย่างขึ้นมาข้างใน .slider โดยที่เราไม่ต้องเพิ่มแท็ก <div> ใน HTML เลย*/{
+    position: absolute;
+    content: ""; /*ต้องมีเสมอเมื่อใช้ before ไม่งั้นจะไม่แสดงผล*/
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%; /*ทำให้กลายเป็นวงกลม*/
+}
+
+/*พอกดคลิกแล้ว สวิตซ์ เปลี่ยนเป็นสีเขียว*/
+input:checked + .slider {
+    background-color: #4caf50;
+}
+
+/*พอกด คลิก ให้เลื่อนปุ่มวงกลมสีขาวไปทางขวา*/
+input:checked + .slider:before {
+    transform: translateX(26px); /*สั่งให้เดินหน้าไปทางแกน x 26 พิกเซล*/
+}
+/*เราใช้ checkbox ใน html เป็นสมองเป็นตัวในการทำงานจากแค่ติกถูก ก็จับมาแต่งตัวใน css มาสร้าง อนิเมชั่นหลอกตา*/
+
+/*
+-----------------------------------------------------------------------------------
+ชุดสำหรับโหมดมืด
+-----------------------------------------------------------------------------------
+*/
+
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+body.dark-mode .hero {
+    background-color: #1a1a1a;
+}
+body.dark-mode .hero-content h1,
+body.dark-mode .hero-content p {
+    color: white;
+}
+
+/*dark-mode about pages*/
+body.dark-mode .about-page {
+    background-color: #1a1a1a;
+}
+body.dark-mode .about-content h1,
+body.dark-mode .about-content p,
+body.dark-mode .about-content li {
+    color: white;
+}
+
 
