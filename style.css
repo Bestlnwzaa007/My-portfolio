@@ -1,4 +1,7 @@
 /*ส่วนของหน้าปก (hero section)*/
+body {
+    font-family: "Archivo Black", sans-serif;
+}
 
 .hero {
     display: flex; /*แบ่งซ้ายขวา*/
@@ -69,37 +72,37 @@
 -----------------------------------------------------------------------------------
 */
 
-.about-page {
+/*.about-page {
     padding: 80px 10%; /*เว้นระยะ บน-ล่าง 80px, ช้าย-ขวา 10%*/
-    background-color: #ffffff;
+    /*background-color: #ffffff;
     min-height: calc(100vh-70px);
     display: flex;
+}*/
+
+/*.about-content {
+    max-width: 800px; จำกัดความกว้าง ไม่ให้ข้อความยาวทะลุจอ
+    /*margin: 0 auto; คำสั่งพิเศษ ดันกล่องนี้ให้อยู่กลางหน้าจอเสมอ
 }
 
-.about-content {
-    max-width: 800px; /*จำกัดความกว้าง ไม่ให้ข้อความยาวทะลุจอ*/
-    /*margin: 0 auto; /*คำสั่งพิเศษ ดันกล่องนี้ให้อยู่กลางหน้าจอเสมอ*/
-}
-
-.about-content h1 {
+/*.about-content h1 {
     font-size: 2.5rem;
     color: #222;
     margin-bottom: 20px;
-    border-bottom: 3px solid #ff5e00; /*ขีดเส้นใต้หัวข้อด้วยสีเขียว โดย 3px คือ ความหนา solid รุปแบบเส้น จะมี dashed dotted*/
+    border-bottom: 3px solid #ff5e00; ขีดเส้นใต้หัวข้อด้วยสีเขียว โดย 3px คือ ความหนา solid รุปแบบเส้น จะมี dashed dotted
     display: inline-block;
 }
 
-.about-content h2 {
+/*.about-content h2 {
     margin-top: 30px;
     color: #ff5e00;
-}
+}*/
 
-.about-content ul {
+/*.about-content ul {
     margin-top: 15px;
     margin-left: 20px;
-    line-height: 1.8; /*ระยะห่างระหว่างบรรทัด*/
+    line-height: 1.8; ระยะห่างระหว่างบรรทัด
 }
-
+*/
 header {
     background-color: #222222;
     color: white;
@@ -107,7 +110,7 @@ header {
     position: sticky; /*ใช้ตอนเลื่อรน scoll หน้าจอ เวเลาเราเลื่อนมันจะติดอยู่ด้านบน*/
     top: 0;
     display: flex;
-    justify-content: space-between; /*ใช้คู่กับ display: flex ใน header มันจะแยกสองอัน ซ้าย ขวา*/
+    justify-content: space-between; /*ใช้คู่กับ display: flex /*ใน header มันจะแยกสองอัน ซ้าย ขวา*/
     align-items: center;
 }
 
@@ -131,6 +134,129 @@ nav a {
 nav a:hover {
     color: #ff7b00;
     /*border-bottom:2.5px solid #ff7b00;*/
+}
+
+/* =========================================
+   หน้า About Me (เกี่ยวกับฉัน)
+   ========================================= */
+
+.about-page {
+    padding: 60px 10%; /* ดันขอบซ้ายขวาให้เข้ามาตรงกลาง */
+}
+
+.page-title {
+    text-align: center; /* จัดหัวข้อใหญ่อยู่ตรงกลาง*/
+    font-size: 2.5rem;
+    margin-bottom: 50px; /* เว้นที่ว่างด้านล่างก่อนถึงเนื้อหา */
+}
+
+.hamdam {
+    color: #ff5e00;
+}
+
+/*แบ่งซ้าย-ขวา*/
+.about-container {
+    display: flex; /* คำสั่งกางกล่องลูกออกเป็นแนวนอน */
+    justify-content: space-between; 
+    gap: 50px; /* ระยะห่างระหว่างกล่องซ้ายกับขวา */
+}
+
+/* สั่งให้ฝั่งซ้ายและขวา แบ่งพื้นที่กันคนละครึ่ง*/
+.about-left, .about-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column; 
+}
+
+/* ตกแต่งเนื้อหาฝั่งซ้าย */
+.about-left h2 {
+    font-size: 2rem;
+    color: #ff5e00;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about-left p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.button-group {
+    margin-top: 30px;
+    margin-left: 90px;
+    display: flex;
+    gap: 15px; /* ระยะห่างระหว่างปุ่ม 2 อัน */
+}
+
+/* ตกแต่งกล่องสกิล 3 อันฝั่งขวา */
+/* ตกแต่งกล่องสกิล 3 อันฝั่งขวา (แบบกล่องใส ขอบสี) */
+.skill-box {
+    background-color: transparent; /* สั่งให้พื้นหลังใสทะลุ! */
+    border: 2px solid #ddd; /* ใส่เส้นขอบบางๆ ให้พอมองเห็นเป็นกล่อง */
+    padding: 25px;
+    margin-bottom: 20px; 
+    border-radius: 10px; 
+    transition: 0.3s; /* สเต็ป 4: เตรียมความสมูทไว้รอเมาส์ชี้ */
+}
+
+/* แถมลูกเล่น: พอเอาเมาส์ไปชี้ ให้ขอบเปลี่ยนเป็นสีส้มเท่ๆ */
+.skill-box:hover {
+    border-color: #ff5e00; 
+    box-shadow: 0 4px 15px rgba(255, 94, 0, 0.1); 
+}
+
+.skill-box h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.skill-box p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+/*-------------------------------------------------------------------------
+หน้าสำหรับ Animation
+---------------------------------------------------------------------------
+*/
+
+/*keyframes เป็นคำสั่งเอาไว้เขียน สคริปต์ ว่าจะให้ ตอน 0(เริ่ม) หรือ 100%(จบ) อยู่ตรงไหนบ้าง*/
+@keyframes fadeInUp {
+    0% {
+        opacity: 0; /* ให้ตอนเริ่มต้นเป็นตัวโปร่งใส (มองไม่เห็น)*/
+        transform: translateY(30px); /* ให้อยู่ข้างล่าง30px ถ้าใส่ค่า + มันจะเลื่อนลงข้างลาง ถ้าใส่ - จะลอยขึ้นด้านบน*/
+    }
+    100% {
+        opacity: 1; /*ตอนจบให้สว่างเต็มที่ 100%*/
+        transform: translateY(0); /*ให้อนิเมชั้นกลับมาอยู่ตำแหน่งเดิม*/
+    }
+}
+
+/* สร้างอนิเมชั่น: เด้งดึ้ง*/
+@keyframes floating {
+    0% {
+        transform: translateY(0px); /* ให้เริ่มที่จุดเดิม */
+    }
+    50% {
+        transform: translateY(-15px); /* ผ่านไปครึ่งทางให้ลอยขึ้นด้านบน 15 px */
+    }
+    100% {
+        transform: translateY(0px); /*กลับมาที่เดิมในตอนจบ*/
+    }
+}
+
+.hero-image img {
+    animation: floating 3px ease-in-out infinite;
+    /* ซินแท็กซ์: ชื่อ | เวลาต่อ 1 รอบ | จังหวะ | เล่นวนไม่รู้จบ */
+    /*box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);*/
+}
+
+/*เอา อนิเมชั้น ไปไว้กับข้อความในหน้าแรก*/
+.hero-content {
+    animation: fadeInUp 1.2s ease-out;
+    /*ซินแท็กซ์: ชื่ออนิเมชั่นที่เราตั้ง | เวลาที่เล่น | จังหวะความสมูท*/
 }
 
 /*
@@ -309,6 +435,10 @@ body.dark-mode .projects-content h1 {
 }
 body.dark-mode .project-date {
     color: #aaa;
+}
+
+body.dark-mode .about-left p, .skill-box p, .skill-box h3 {
+    color: white;
 }
 
 
