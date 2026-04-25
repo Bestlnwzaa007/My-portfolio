@@ -538,6 +538,59 @@ body.dark-mode .contact-form textarea {
 
 }
 
+/*
+มือถือ
+*/
+@media (max-width: 768px) {
+    
+    header {
+        flex-direction: column; /* เรียงโลโก้กับเมนูซ้อนกัน */
+        gap: 15px;
+        padding: 15px 5%;
+        text-align: center;
+    }
+    
+    nav {
+        flex-wrap: wrap; /* ถ้าเมนูยาวไป ให้ปัดตกบรรทัดใหม่ */
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero {
+        flex-direction: column; /* เปลี่ยนจากซ้ายขวา เป็นบนลงล่าง */
+        text-align: center; /* จัดข้อความให้อยู่ตรงกลาง */
+        padding: 40px 5%; /* ลดขอบด้านข้างลงเหลือ 5% */
+        margin-top: 20px;
+    }
+
+    .hero-content {
+        max-width: 100%; /* ยกเลิกการจำกัดความกว้าง 50% ให้กางเต็มจอ */
+        margin-bottom: 30px;
+    }
+
+    .hero-image img {
+        width: 80%; /* ปรับรูปโปรไฟล์ให้พอดีกับมือถือ */
+        max-width: 300px;
+    }
+
+    .about-container {
+        flex-direction: column; /* เปลี่ยนให้อยู่บนลงล่าง */
+    }
+
+    .about-left, .about-right {
+        width: 100%; /* ให้กางเต็มจอ 100% */
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem; 
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+}
 
 
 
