@@ -26,17 +26,61 @@
                     <a href="about.html">เกี่ยวกับฉัน</a>
                     <a href="projects.html">ผลงาน</a>
                     <a href="contact.html">ติดต่อ</a>
+
+                    
+                    <label class="theme-switch" for="checkbox"> 
+                        <!--for checkbox คือการผูกมัด กับ แท็กข้างในที่มี id = "ckeckbox"-->
+
+                        <input type="checkbox" id="checkbox" />
+                        <!--คือช่องสี่เหลี่ยมสำหรับ ติ๊กถูก เป็นตัวเก็บสถาณะว่าตอนนี้สวิตซ์ เปิด ปิด อยู่-->
+
+                        <div class="slider"></div>
+                        <!--เป็นกล่องเปล่าๆ ที่เราจะเอา css มาปั้นให้เป็น กรอบสวิตซ์ วงรี-->
+                        
+                    </label>
                 </nav>
         </header>
 
-        <section class="about-page">
-            <div class="about-content">
-                <h1>ช่องทางการติดต่อ</h1>
-                <ul>
-                    <li><strong>Facebook: </strong>Kittipopmarom</li>
-                    <li><strong>IG: </strong>peddong_nampra</li>
-                    <li><strong>Email: </strong>tachada.marom@gmail.com</li>
-                </ul>
+        <section class="contact-section">
+            <h1 class="page-title">GET IN <span class="highlight">TOUCH</span></h1>
+            <div class="contact-container">
+                <div class="contact-left">
+                    <h2>Message me</h2>
+                    <p>หากทุกคนมีคำถามหรือต้องการพูดคุยกับผม สามารถติดต่อมาได้ผ่านช่องทางด้านล่างนี้ได้เลยคับ</p>
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            Email:<a href="mailto:tachada.marom@gmail.com">tachada.marom@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="social-link">
+                        <a href="https://www.facebook.com/kittipop.marom/" target="_blank" class="social-fb">Facebook</a> 
+                        <!--target="_blank" คือ คำสั่งเมื่อเราคลิกลิ้งนี้แล้วให้เปิด แท็บใหม่ เว็บเราจะได้ไม่หายไปไหน-->
+                        <!-- fb ig ก็เป็นอีกคลาสเล็กๆ -->
+                        <a href="https://www.instagram.com/peddong_nampra/" target="_blank" class="social-ig">Instagram</a>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <form class="contact-form"> <!--<form> คือ คำสั่งสร้างแบบฟรอมเอาไว้กรอกข้อมูล-->
+                        <div class="input-group">
+                           <!--เป็นการสร้างช่องเก็บข้อมูล โดย placeholder คือ ข้อความจางๆ ที่บอกว่าต้องกรอกอะไร และ required คือการบังคับว่า ห้ามเว้นว่าง-->
+
+                            <input type="text" placeholder="Name" required>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+
+                        <input type="text" placeholder="Subject" required>
+
+                        <textarea placeholder="Message..." rows="5" required></textarea>
+                        <!--ช่องกรอกข้อความแบยาวๆ พิมพ์ได้หลายบรรทัด-->
+                        <button type="submit" class="btn">Send Message</button>
+                        <!--type ใช้บอกว่า ปุ่มนี้ใช้ส่งฟรอม ถ้าอยู่ในfrom ทุกอย่างจะถูกส่งไปที่ server-->
+                    </form>
+                </div>
+
+
             </div>
         </section>
         

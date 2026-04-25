@@ -201,7 +201,7 @@ nav a:hover {
     transition: 0.3s; /* สเต็ป 4: เตรียมความสมูทไว้รอเมาส์ชี้ */
 }
 
-/* แถมลูกเล่น: พอเอาเมาส์ไปชี้ ให้ขอบเปลี่ยนเป็นสีส้มเท่ๆ */
+/* แถมลูกเล่น: พอเอาเมาส์ไปชี้ ให้ขอบเปลี่ยนเป็นสีส้ม */
 .skill-box:hover {
     border-color: #ff5e00; 
     box-shadow: 0 4px 15px rgba(255, 94, 0, 0.1); 
@@ -437,8 +437,105 @@ body.dark-mode .project-date {
     color: #aaa;
 }
 
-body.dark-mode .about-left p, .skill-box p, .skill-box h3 {
+body.dark-mode .about-left p {
     color: white;
+}
+
+body.dark-mode .skill-box p {
+    color: white;
+}
+
+body.dark-mode .skill-box h3 {
+    color: white;
+}
+
+/*
+----------------------------------------------------------------------
+ส่วนของหน้า contact
+----------------------------------------------------------------------
+*/
+
+.contact-section {
+    padding: 60px 10%; /*เว้นระยะห่างจากขอบจอ บน-ล่าง 60px ซ้าย-ขวา 10%*/
+}
+
+.contact-container {
+    display: flex;
+    gap: 50px; /*เว้นระยะห่าง ซ้ายขวา*/
+    margin-top: 40px; /*ให้ห่างจากหัวข้อ h1 ด้านบน*/
+}
+
+.contact-left, .contact-right {
+    flex: 1; /*แบ่งพื้นที่กันคนละครึ่ง*/
+}
+
+.social-link {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-fb {
+    padding: 10px 25px; /* ขนาดปุ่ม */
+    border-radius: 5px;
+    text-decoration: none; /*เอาเส้นใต้ลิ้งออก*/
+    color: white;
+    font-weight: bold;
+    background-color: #1877f2;
+    transition: 0.3s; /*มีตลอดตอนอยากให้มี อนิเมชั่น*/
+}
+
+.social-ig {
+    padding: 10px 25px; /* ขนาดปุ่ม */
+    border-radius: 5px;
+    text-decoration: none; /*เอาเส้นใต้ลิ้งออก*/
+    color: white;
+    font-weight: bold;
+    background-color: #e4405f;
+    transition: 0.3s; /*มีตลอดตอนอยากให้มี อนิเมชั่น*/
+}
+
+.social-fb:hover {
+    transform: translateY(-3px);
+    background-color: #0e4893;
+    box-shadow: 0 5px 15px rgb(0, 0, 0, 0.2); /*เพิ่มเงาตอนลอย*/
+}
+
+.social-ig:hover {
+    transform: translateY(-3px);
+    background-color: #9b2c40;
+    box-shadow: 0 5px 15px rgb(0, 0, 0, 0.2); /*เพิ่มเงาตอนลอย*/
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column; /* ให้ช่องกรอก เรียงกันลงมาเป้นแนวตั้ง*/
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none; /*เอาเส้นขอบสีฟ้าเวลาคลิก ออก*/
+    font-family: inherit; /*ใช้ฟรอนเดียวกับตัวเว็ป*/
+}
+
+/*------------------------------------
+โหมดมืด ของหน้านี้
+--------------------------------------*/
+
+body.dark-mode .contact-form input, 
+body.dark-mode .contact-form textarea {
+    background-color: #121212;
+    border-color: #444; /*ขอบสีเข้มขึ้น*/
+    color: white;
+
 }
 
 
